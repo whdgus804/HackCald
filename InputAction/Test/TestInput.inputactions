@@ -1,0 +1,118 @@
+{
+    "name": "TestInput",
+    "maps": [
+        {
+            "name": "One",
+            "id": "9aa6cdf0-b9ff-41f4-b564-d9db059bf0d4",
+            "actions": [
+                {
+                    "name": "one",
+                    "type": "Button",
+                    "id": "c77e9f49-8294-42f8-a5ac-e537cd56c005",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "7c402c8b-a284-4fd5-b5e4-a663cc9a1678",
+                    "path": "<Keyboard>/1",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "one",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Two",
+            "id": "d71b0e75-cab8-4580-82ec-b5d0d26532c0",
+            "actions": [
+                {
+                    "name": "two",
+                    "type": "Button",
+                    "id": "d8f8ce74-bc62-4785-9b18-2d4bd80ea34c",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "e755c31e-ed69-4f44-9621-772c4a38ac78",
+                    "path": "<Keyboard>/2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "two",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Three",
+            "id": "2d8a6626-2f05-4f50-ba69-3076bbd565ed",
+            "actions": [
+                {
+                    "name": "three",
+                    "type": "Button",
+                    "id": "45567d0f-5f5f-4349-a43c-697e6b559bcf",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "dcf1a0f5-18e3-4773-8af2-e686bc0b0ead",
+                    "path": "<Keyboard>/3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "three",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Four",
+            "id": "e5081c1b-98be-4553-ba8a-6ed59ed778dc",
+            "actions": [
+                {
+                    "name": "four",
+                    "type": "Button",
+                    "id": "273a1403-ec4d-437c-b15b-6ca9eb0293f8",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "d05211b3-a5ef-45bb-b9b6-468d39e96081",
+                    "path": "<Keyboard>/4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "four",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
